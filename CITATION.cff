@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying arXiv paper."
+title: "Physics-Informed Neural Networks for MIMO Beam Map and Environment Reconstruction"
+authors:
+  - family-names: "Chen"
+    given-names: "Wangqian"
+  - family-names: "Chen"
+    given-names: "Junting"
+  - family-names: "Cui"
+    given-names: "Shuguang"
+year: 2025
+identifiers:
+  - type: arxiv
+    value: "2510.21238"
+  - type: doi
+    value: "10.48550/arXiv.2510.21238"
+license: MIT
